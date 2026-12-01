@@ -24,7 +24,7 @@ Text Domain: kadence-alma-de-piedra
 }
 
 body { background-color: var(--adp-bg); color: var(--adp-ink); font-family: var(--adp-font-body); }
-h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--adp-ink); font-weight: 400; letter-spacing: 0.015em; word-spacing: 0.08em; }
+h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--adp-ink); font-weight: 400; letter-spacing: 0.025em; word-spacing: 0.14em; }
 
 .site-header .site-top-header-wrap { background-color: var(--adp-surface); border-bottom: 1px solid var(--adp-border); }
 .site-header .site-main-header-wrap { background-color: rgba(248, 246, 241, 0.96); border-bottom: 1px solid var(--adp-border); }
