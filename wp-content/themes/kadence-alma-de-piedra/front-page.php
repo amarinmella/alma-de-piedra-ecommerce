@@ -41,8 +41,8 @@ $shop_url = function_exists("wc_get_page_permalink") ? wc_get_page_permalink("sh
           <p>Vía Blue Express con código de seguimiento en tiempo real.</p>
         </div>
         <div class="adp-value-item">
-          <h4>Transferencia &amp; Descuentos</h4>
-          <p>Pago por transferencia bancaria y cupones de descuento en tu compra.</p>
+          <h4>Mercado Pago, Transferencia &amp; Cupones</h4>
+          <p>Paga con tarjetas, cuotas, transferencia bancaria y cupones de descuento.</p>
         </div>
       </div>
     </div>
@@ -95,7 +95,8 @@ $shop_url = function_exists("wc_get_page_permalink") ? wc_get_page_permalink("sh
           </div>
         </a>
         <a class="adp-bento-card adp-bento-card--third" href="<?php echo esc_url(home_url("/product-category/otros/")); ?>">
-          <div class="adp-bento-bg" style="background-image: url('<?php echo esc_url($base_uploads . "alma-hero.jpg"); ?>');"></div>
+          <?php $otros_img = wp_get_attachment_image_url(120, "large") ?: ($base_uploads . "alma-hero.jpg"); ?>
+          <div class="adp-bento-bg" style="background-image: url('<?php echo esc_url($otros_img); ?>');"></div>
           <div class="adp-bento-content">
             <span class="adp-bento-tag">Edición Especial</span>
             <h3>Otros</h3>
@@ -116,7 +117,7 @@ $shop_url = function_exists("wc_get_page_permalink") ? wc_get_page_permalink("sh
         </div>
         <a class="adp-btn-secondary" href="<?php echo esc_url($shop_url); ?>">Ver Colección Completa &rarr;</a>
       </div>
-      <?php echo do_shortcode('[products limit="4" columns="4" orderby="date" order="DESC"]'); ?>
+      <?php echo do_shortcode('[products limit="4" columns="4" visibility="featured"]'); ?>
       <div class="adp-custom-banner">
         <div>
           <p class="adp-eyebrow">A tu medida</p>

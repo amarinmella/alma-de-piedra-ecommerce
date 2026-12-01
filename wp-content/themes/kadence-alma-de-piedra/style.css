@@ -141,7 +141,8 @@ h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--ad
 .adp-contact-form input:focus, .adp-contact-form textarea:focus { outline: none; border-color: var(--adp-accent); }
 .adp-alert-success { padding: 14px 16px; border-radius: 6px; background-color: rgba(138, 154, 134, 0.16); border: 1px solid var(--adp-sage); color: var(--adp-ink); font-size: 14px; }
 .adp-alert-error { padding: 12px 14px; border-radius: 6px; background-color: rgba(198, 156, 109, 0.18); border: 1px solid var(--adp-amber); color: var(--adp-ink); font-size: 13px; margin-bottom: 16px; }
-.adp-wsp-float { position: fixed; right: 20px; bottom: 20px; z-index: 999; display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background-color: var(--adp-sage); color: #FFFFFF !important; font-family: var(--adp-font-body); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; box-shadow: 0 8px 24px rgba(77, 70, 60, 0.22); transition: transform 0.2s ease, background-color 0.2s ease; }
+.adp-wsp-float { position: fixed; right: 20px; bottom: 20px; z-index: 999; display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; background-color: #4F634B; color: #FFFFFF !important; font-family: var(--adp-font-body); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; box-shadow: 0 8px 24px rgba(44, 38, 32, 0.28); transition: transform 0.2s ease, background-color 0.2s ease; }
+.adp-wsp-float svg { flex-shrink: 0; }
 .adp-wsp-float:hover { background-color: var(--adp-ink); transform: translateY(-2px); }
 @media (max-width: 900px) { .adp-contact-grid { grid-template-columns: 1fr; } }
 
@@ -193,4 +194,22 @@ h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--ad
 .woocommerce ul.products li.product:focus-within .woocommerce-loop-image-link img.adp-hover-img {
   opacity: 1;
   transform: scale(1.03);
+}
+@media (hover: none) {
+  .woocommerce ul.products li.product .woocommerce-loop-image-link:has(img.adp-hover-img)::after {
+    content: "Ver en cuello";
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    z-index: 3;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: rgba(44, 38, 32, 0.78);
+    color: #F8F6F1;
+    font-family: var(--adp-font-body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
 }
