@@ -24,7 +24,7 @@ Text Domain: kadence-alma-de-piedra
 }
 
 body { background-color: var(--adp-bg); color: var(--adp-ink); font-family: var(--adp-font-body); }
-h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--adp-ink); font-weight: 400; }
+h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--adp-ink); font-weight: 400; letter-spacing: 0.015em; word-spacing: 0.08em; }
 
 .site-header .site-top-header-wrap { background-color: var(--adp-surface); border-bottom: 1px solid var(--adp-border); }
 .site-header .site-main-header-wrap { background-color: rgba(248, 246, 241, 0.96); border-bottom: 1px solid var(--adp-border); }
@@ -42,7 +42,7 @@ h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--ad
 .adp-hero { position: relative; min-height: 680px; display: flex; align-items: center; background-size: cover; background-position: center; overflow: hidden; }
 .adp-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(248,246,241,0.96) 0%, rgba(248,246,241,0.84) 55%, rgba(248,246,241,0.28) 100%); }
 .adp-hero-inner { position: relative; z-index: 2; max-width: 640px; padding: 72px 0; }
-.adp-hero h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 20px 0; }
+.adp-hero h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.12; letter-spacing: 0.005em; word-spacing: 0.06em; margin: 0 0 20px 0; }
 .adp-hero p.adp-lead { font-size: 17px; line-height: 1.65; color: var(--adp-ink); margin: 0 0 28px 0; }
 .adp-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 36px; }
 .adp-hero-badges { display: flex; flex-wrap: wrap; gap: 24px; padding-top: 20px; border-top: 1px solid var(--adp-border); }
