@@ -12,10 +12,12 @@ $shop_url = function_exists("wc_get_page_permalink") ? wc_get_page_permalink("sh
           <img src="<?php echo esc_url($base_uploads . "alma-taller.jpg"); ?>" alt="Alma De Piedra — Seleccionado en Chile" />
         </div>
         <div class="adp-split-body">
-          <p class="adp-eyebrow"><span class="adp-eyebrow-line"></span> Alma De Piedra • Seleccionado en Chile</p>
-          <h1>Joyas que habitan tu piel</h1>
-          <p>En Alma De Piedra concebimos cada joya como una pieza con sentido pensada para conectar contigo. Seleccionamos en Chile collares, chokers y accesorios con piedras naturales y gemas, junto a acabados enchapados en plata 925 y oro 18k de alta durabilidad.</p>
-          <p>Cada pedido llega en una bolsita con nuestro diseño y empaque cuidado, con despacho fijo a RM, V y VI Región y envíos a todo Chile vía Blue Express.</p>
+          <p class="adp-eyebrow"><span class="adp-eyebrow-line"></span> Nuestra Historia • Sofi &amp; Fer</p>
+          <h1>Alma de Piedra</h1>
+          <p>Alma de Piedra nació de algo muy íntimo: dos amigas, Sofi y Fer, que encontraron en el tejido una forma de expresión durante sus propios momentos de pausa. Lo que comenzó como un espacio creativo fue creciendo hasta convertirse en este proyecto que hoy compartimos con ustedes.</p>
+          <p>Creemos que las joyas van mucho más allá de adornar: son pequeñas expresiones de quienes somos, de lo que sentimos y de las etapas que vamos viviendo.</p>
+          <p>Hoy combinamos piezas que creamos a mano con diseños que seleccionamos cuidadosamente, buscando propuestas que unan tendencias, belleza y originalidad. Nos atraen las joyas con personalidad, detalles especiales y una energía única.</p>
+          <p>Nos encanta pensar que cada joya que eliges es una forma de expresar tu estilo, conectar con tu esencia y llevar contigo algo que refleje quién eres.</p>
           <div class="adp-stats">
             <div class="adp-stat">
               <strong>100%</strong>

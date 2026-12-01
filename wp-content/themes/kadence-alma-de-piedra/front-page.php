@@ -135,10 +135,10 @@ $shop_url = function_exists("wc_get_page_permalink") ? wc_get_page_permalink("sh
           <img src="<?php echo esc_url($base_uploads . "alma-taller.jpg"); ?>" alt="Alma De Piedra — Joyas que habitan tu piel" loading="lazy" />
         </div>
         <div class="adp-split-body">
-          <p class="adp-eyebrow"><span class="adp-eyebrow-line"></span> Nuestra Esencia</p>
-          <h2>Joyas seleccionadas con sentido para conectar contigo</h2>
-          <p>En Alma De Piedra entendemos la joyería como una prolongación de tu propia energía. Seleccionamos en Chile cada pieza buscando equilibrio entre metales enchapados en oro 18k o plata 925 y la autenticidad de las piedras naturales y gemas.</p>
-          <p>Creemos en elegir con intención: joyas atemporales, cómodas y luminosas que habitan tu piel y te acompañan en cada momento del día.</p>
+          <p class="adp-eyebrow"><span class="adp-eyebrow-line"></span> Nuestra Historia</p>
+          <h2>Sofi y Fer: joyas que habitan tu piel</h2>
+          <p>Alma de Piedra nació de algo muy íntimo: dos amigas, Sofi y Fer, que encontraron en el tejido una forma de expresión durante sus propios momentos de pausa. Lo que comenzó como un espacio creativo fue creciendo hasta convertirse en este proyecto que hoy compartimos con ustedes.</p>
+          <p>Hoy combinamos piezas que creamos a mano con diseños que seleccionamos cuidadosamente, buscando propuestas con personalidad, belleza y originalidad para que cada joya que eliges refleje quién eres.</p>
           <div class="adp-stats">
             <div class="adp-stat">
               <strong>100%</strong>
