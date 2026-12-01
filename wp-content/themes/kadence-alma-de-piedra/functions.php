@@ -208,6 +208,14 @@ add_action("wp_footer", function () {
 });
 
 /**
+ * Favicon SVG nítido en navegadores modernos.
+ */
+add_action("wp_head", function () {
+    $svg_url = get_stylesheet_directory_uri() . "/favicon.svg";
+    echo '<link rel="icon" href="' . esc_url($svg_url) . '" type="image/svg+xml">' . "\n";
+}, 5);
+
+/**
  * SEO base, Open Graph (WhatsApp/Instagram) y Schema JewelryStore si no hay plugin SEO activo.
  */
 add_action("wp_head", function () {
