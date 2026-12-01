@@ -11,9 +11,9 @@ Text Domain: kadence-alma-de-piedra
   --adp-surface-low: #F5F3EE;
   --adp-surface: #E8E0D3;
   --adp-stone: #BDB39D;
-  --adp-accent: #786E60;
-  --adp-ink: #4D463C;
-  --adp-ink-muted: #7D766D;
+  --adp-accent: #5E5549;
+  --adp-ink: #2C2620;
+  --adp-ink-muted: #575047;
   --adp-gold: #D4AF37;
   --adp-sage: #8A9A86;
   --adp-amber: #C69C6D;
@@ -40,19 +40,22 @@ h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--ad
 .adp-btn-secondary:hover { background-color: var(--adp-surface); }
 
 .adp-hero { position: relative; min-height: 680px; display: flex; align-items: center; background-size: cover; background-position: center; overflow: hidden; }
-.adp-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(248,246,241,0.95) 0%, rgba(248,246,241,0.78) 52%, rgba(248,246,241,0.18) 100%); }
+.adp-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(248,246,241,0.96) 0%, rgba(248,246,241,0.84) 55%, rgba(248,246,241,0.28) 100%); }
 .adp-hero-inner { position: relative; z-index: 2; max-width: 640px; padding: 72px 0; }
 .adp-hero h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 20px 0; }
-.adp-hero p.adp-lead { font-size: 17px; line-height: 1.65; color: #4c463e; margin: 0 0 28px 0; }
+.adp-hero p.adp-lead { font-size: 17px; line-height: 1.65; color: var(--adp-ink); margin: 0 0 28px 0; }
 .adp-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 36px; }
 .adp-hero-badges { display: flex; flex-wrap: wrap; gap: 24px; padding-top: 20px; border-top: 1px solid var(--adp-border); }
-.adp-hero-badge strong { display: block; font-family: var(--adp-font-display); font-size: 18px; font-weight: 500; color: var(--adp-ink); }
-.adp-hero-badge span { font-size: 12px; color: var(--adp-ink-muted); }
+.adp-hero-badge strong { display: block; font-family: var(--adp-font-display); font-size: 19px; font-weight: 600; color: var(--adp-ink); }
+.adp-hero-badge span { font-size: 13px; color: var(--adp-ink-muted); }
 
 .adp-values { background-color: var(--adp-surface-low); border-top: 1px solid var(--adp-border); border-bottom: 1px solid var(--adp-border); padding: 32px 0; }
 .adp-values-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.adp-value-item h4 { font-family: var(--adp-font-display); font-size: 17px; margin: 0 0 4px 0; color: var(--adp-ink); }
-.adp-value-item p { font-size: 13px; line-height: 1.5; margin: 0; color: #4c463e; }
+.adp-value-item h4 { font-family: var(--adp-font-display); font-size: 18px; font-weight: 600; margin: 0 0 6px 0; color: var(--adp-ink); }
+.adp-value-item p { font-size: 14px; line-height: 1.55; margin: 0; color: var(--adp-ink-muted); }
+@media (max-width: 768px) {
+  .adp-hero::before { background: rgba(248, 246, 241, 0.92); }
+}
 
 .adp-section { padding: 72px 0; }
 .adp-section-alt { background-color: var(--adp-surface-low); padding: 72px 0; }
