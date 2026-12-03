@@ -94,7 +94,11 @@ h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--ad
 .woocommerce ul.products li.product:hover { box-shadow: var(--adp-shadow); transform: translateY(-2px); }
 .woocommerce ul.products li.product a img { aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
 .woocommerce ul.products li.product .woocommerce-loop-product__title { font-family: var(--adp-font-display); font-size: 17px; color: var(--adp-ink); padding: 8px 0 4px 0; }
-.woocommerce ul.products li.product .price { font-family: var(--adp-font-body); font-weight: 600; font-size: 15px; letter-spacing: 0.02em; color: var(--adp-ink); }
+.woocommerce ul.products li.product .price { font-family: var(--adp-font-body); font-weight: 600; font-size: 15px; letter-spacing: 0.02em; color: var(--adp-ink); margin-bottom: 10px; display: block; }
+.woocommerce ul.products li.product .product-details { display: flex; flex-direction: column; flex: 1; }
+.woocommerce ul.products li.product .product-action-wrap { position: static !important; opacity: 1 !important; margin-top: auto !important; padding: 6px 0 0 0 !important; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.woocommerce ul.products li.product a.added_to_cart { display: inline-flex; align-items: center; padding: 8px 12px; margin: 0; font-family: var(--adp-font-body); font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--adp-ink); border: 1px solid var(--adp-stone); border-radius: 4px; text-decoration: none; }
+.woocommerce ul.products li.product a.added_to_cart:hover { background-color: var(--adp-surface); }
 .woocommerce a.button, .woocommerce button.button, .woocommerce input.button { background-color: var(--adp-accent); color: var(--adp-bg); border-radius: 4px; font-family: var(--adp-font-body); font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 12px 20px; }
 .woocommerce a.button:hover, .woocommerce button.button:hover, .woocommerce input.button:hover { background-color: var(--adp-ink); color: var(--adp-bg); }
 
