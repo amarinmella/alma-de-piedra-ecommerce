@@ -167,6 +167,8 @@ add_shortcode("adp_contact_form", function () {
       </div>
       <div class="adp-contact-info">
         <h3>Canales directos</h3>
+        <p><strong>Correo:</strong> <a class="adp-inline-link" href="mailto:ventas@almadepiedra.cl">ventas@almadepiedra.cl</a></p>
+        <p><strong>Teléfono / WhatsApp:</strong> <a class="adp-inline-link" href="https://wa.me/56956077700" target="_blank" rel="noopener noreferrer">+56 9 5607 7700</a></p>
         <p><strong>Instagram DM:</strong> <a class="adp-inline-link" href="https://www.instagram.com/almadepiedra.cl/" target="_blank" rel="noopener noreferrer">@almadepiedra.cl</a></p>
         <p><strong>Despachos:</strong> Santiago (RM), V y VI Región ($3.500 CLP) y todo Chile vía Blue Express.</p>
         <p><strong>Preguntas frecuentes:</strong> Revisa nuestra guía rápida de materiales, cuidados y envíos en <a class="adp-inline-link" href="<?php echo esc_url(home_url("/preguntas-frecuentes/")); ?>">Preguntas Frecuentes</a>.</p>

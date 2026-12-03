@@ -39,9 +39,10 @@ h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--ad
 .adp-btn-secondary { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; background-color: rgba(248, 246, 241, 0.85); color: var(--adp-ink) !important; font-family: var(--adp-font-body); font-size: 11px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; text-decoration: none; border-radius: 4px; border: 1px solid var(--adp-stone); transition: background-color 0.2s ease; }
 .adp-btn-secondary:hover { background-color: var(--adp-surface); }
 
-.adp-hero { position: relative; min-height: 680px; display: flex; align-items: center; background-size: cover; background-position: center; overflow: hidden; }
-.adp-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(248,246,241,0.96) 0%, rgba(248,246,241,0.84) 55%, rgba(248,246,241,0.28) 100%); }
-.adp-hero-inner { position: relative; z-index: 2; max-width: 640px; padding: 72px 0; }
+.adp-hero { position: relative; min-height: 620px; max-width: 1192px; width: calc(100% - 48px); margin: 24px auto 32px auto; border-radius: 12px; box-shadow: var(--adp-shadow); display: flex; align-items: center; background-image: url('/wp-content/uploads/2026/11/alma-hero.jpg?v=20261203') !important; background-size: cover; background-position: center; overflow: hidden; }
+.adp-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(248,246,241,0.96) 0%, rgba(248,246,241,0.90) 34%, rgba(248,246,241,0.58) 44%, rgba(248,246,241,0.12) 54%, rgba(248,246,241,0) 65%); }
+.adp-hero .adp-container { width: 100%; padding: 0 48px; }
+.adp-hero-inner { position: relative; z-index: 2; max-width: 520px; padding: 64px 0; }
 .adp-hero h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.12; letter-spacing: 0.005em; word-spacing: 0.06em; margin: 0 0 20px 0; }
 .adp-hero p.adp-lead { font-size: 17px; line-height: 1.65; color: var(--adp-ink); margin: 0 0 28px 0; }
 .adp-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 36px; }
@@ -49,16 +50,22 @@ h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--ad
 .adp-hero-badge strong { display: block; font-family: var(--adp-font-display); font-size: 19px; font-weight: 600; color: var(--adp-ink); }
 .adp-hero-badge span { font-size: 13px; color: var(--adp-ink-muted); }
 
-.adp-values { background-color: var(--adp-surface-low); border-top: 1px solid var(--adp-border); border-bottom: 1px solid var(--adp-border); padding: 32px 0; }
+.adp-values { background-color: var(--adp-surface-low); border: 1px solid var(--adp-border); border-radius: 12px; max-width: 1192px; width: calc(100% - 48px); margin: 0 auto; padding: 28px 0; }
+.adp-values .adp-container { padding: 0 36px; }
 .adp-values-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .adp-value-item h4 { font-family: var(--adp-font-display); font-size: 18px; font-weight: 600; margin: 0 0 6px 0; color: var(--adp-ink); }
 .adp-value-item p { font-size: 14px; line-height: 1.55; margin: 0; color: var(--adp-ink-muted); }
 @media (max-width: 768px) {
-  .adp-hero::before { background: rgba(248, 246, 241, 0.92); }
+  .adp-hero { min-height: auto; background-color: var(--adp-bg); background-size: 100% auto; background-position: center top; background-repeat: no-repeat; }
+  .adp-hero::before { background: linear-gradient(180deg, rgba(248,246,241,0) 0px, rgba(248,246,241,0) 130px, rgba(248,246,241,0.92) 190px, #F8F6F1 215px, #F8F6F1 100%); }
+  .adp-hero, .adp-values, .adp-section-alt { width: calc(100% - 32px); }
+  .adp-hero .adp-container, .adp-values .adp-container, .adp-section-alt .adp-container { padding: 0 20px; }
+  .adp-hero-inner { padding: 205px 0 36px 0; }
 }
 
 .adp-section { padding: 72px 0; }
-.adp-section-alt { background-color: var(--adp-surface-low); padding: 72px 0; }
+.adp-section-alt { background-color: var(--adp-surface-low); border: 1px solid var(--adp-border); border-radius: 12px; max-width: 1192px; width: calc(100% - 48px); margin: 0 auto; padding: 56px 0; }
+.adp-section-alt .adp-container { padding: 0 36px; }
 .adp-section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 36px; }
 .adp-section-head h2 { font-size: clamp(28px, 3.5vw, 38px); line-height: 1.2; margin: 0; }
 .adp-section-head p.adp-sub { max-width: 420px; font-size: 14px; line-height: 1.6; color: #4c463e; margin: 0; }
@@ -70,6 +77,11 @@ h1, h2, h3, .adp-display { font-family: var(--adp-font-display); color: var(--ad
 .adp-bento-card--half { grid-column: span 6; }
 .adp-bento-card--third { grid-column: span 4; }
 .adp-bento-bg { position: absolute; inset: 0; background-size: cover; background-position: center; transition: transform 0.6s ease; }
+a[href*="/product-category/enchapado-en-plata/"] .adp-bento-bg { background-image: url('/wp-content/uploads/2026/11/cat-collares-plata.jpg?v=20261203') !important; background-position: center 80%; }
+a[href*="/product-category/enchapado-en-oro/"] .adp-bento-bg { background-image: url('/wp-content/uploads/2026/11/cat-collares-oro.jpg?v=20261203') !important; background-position: center 80%; }
+a[href*="/product-category/otros/"] .adp-bento-bg { background-image: url('/wp-content/uploads/2026/11/cat-otros.jpg?v=20261203') !important; background-position: center 40%; }
+a[href*="/product-category/piedras-naturales/"] .adp-bento-bg { background-image: url('/wp-content/uploads/2026/11/cat-piedras-naturales.jpg?v=20261203') !important; background-position: center 45%; }
+a[href*="/product-category/chokers/"] .adp-bento-bg { background-image: url('/wp-content/uploads/2026/11/cat-chokers.jpg?v=20261203') !important; background-position: center 45%; }
 .adp-bento-card:hover .adp-bento-bg { transform: scale(1.04); }
 .adp-bento-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(45,40,34,0.12) 0%, rgba(45,40,34,0.52) 55%, rgba(45,40,34,0.88) 100%); }
 .adp-bento-content { position: relative; z-index: 2; }
