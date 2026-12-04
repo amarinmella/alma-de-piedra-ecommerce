@@ -295,3 +295,22 @@ add_action("wp_head", function () {
         echo '<script type="application/ld+json">' . wp_json_encode($schema, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . '</script>' . "\n";
     }
 }, 5);
+
+/**
+ * Google Analytics 4 (gtag.js).
+ */
+add_action("wp_head", function () {
+    if (is_admin()) {
+        return;
+    }
+    ?>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TSZ6XQJFBC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-TSZ6XQJFBC');
+    </script>
+    <?php
+}, 5);
